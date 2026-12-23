@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+:root{--ink:#10271f;--green:#067a55;--soft:#f2f9f6;--line:#cbe0d8;--red:#c9303e;--pink:#fbeaea;--amber:#b86e00}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 Poppins,"Noto Sans Bengali",system-ui,sans-serif}
+header{border-bottom:3px solid var(--green);padding:14px 16px}h1{margin:0;color:var(--green)}main{max-width:980px;margin:auto;padding:16px}
+nav,form,.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+button,.btn{font:inherit;padding:6px 13px;border:1px solid var(--green);border-radius:8px;background:#fff;color:var(--green);cursor:pointer;text-decoration:none}
+button[aria-pressed=true]{background:var(--green);color:#fff}button:disabled{opacity:.5}
+input,textarea{font:inherit;padding:7px;border:1px solid var(--line);border-radius:8px;max-width:100%}textarea{width:100%}label{display:grid;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:24px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0}
+.bad{background:var(--pink);border-color:var(--red)}.red{color:var(--red)}.amber{color:var(--amber)}.green{color:var(--green)}
+meter{width:180px;height:18px}svg{width:100%;max-width:560px}
